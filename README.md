@@ -36,6 +36,22 @@
 - 🌐 Blockchain in the Web3 World
 
 ---
+<!-- CAPTURE STACK -->
+<h2 align="center">CAPTURE STACK</h2>
+
+<div align="center">
+  <!-- Your four skill badges here -->
+</div>
+
+<!-- RED TEXT ANIMATION -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=FF0000&center=true&vCenter=true&width=600&lines=BUILD+%E2%80%A2+DEPLOY+%E2%80%A2+EVOLVE;CODE+THE+FUTURE;BLOCKCHAIN+IS+THE+WAY" />
+</div>
+
+<!-- TECHNOLOGY STACK -->
+<h2 align="center">TECHNOLOGY STACK</h2>
+
+<!-- Your existing technology badges here -->
 
 ## 🛠️ TECHNOLOGY STACK
 
