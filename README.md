@@ -82,11 +82,12 @@ I'm an aspiring Blockchain Developer interested in building practical decentrali
 
 
 
+
 ## ◈ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-[![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=hkamble11&bg_color=0d1117&color=00d68f&line=00d68f&point=ffffff&area=true&hide_border=true)](https://github.com/hkamble11)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hkamble11&theme=github_dark" width="100%" alt="GitHub Contribution Summary"/>
 
 </div>
 
