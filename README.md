@@ -40,13 +40,9 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=solidity,ethereum&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SOLIDITY-00FF99?style=for-the-badge&logo=solidity&logoColor=black"/>
-<img src="https://img.shields.io/badge/ETHEREUM-0D1117?style=for-the-badge&logo=ethereum&logoColor=00FF99"/>
-<img src="https://img.shields.io/badge/HARDHAT-0D1117?style=for-the-badge&logo=hardhat&logoColor=yellow"/>
+<img src="https://img.shields.io/badge/SOLIDITY-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETHEREUM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
+<img src="https://img.shields.io/badge/HARDHAT-FFF100?style=for-the-badge&logo=hardhat&logoColor=black"/>
 <img src="https://img.shields.io/badge/REMIX-000000?style=for-the-badge&logo=ethereum&logoColor=white"/>
 
 </div>
