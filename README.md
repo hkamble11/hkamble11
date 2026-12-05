@@ -2,17 +2,17 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B2B,100:00D68F&height=190&section=header&text=HIMANSHU%20KAMBLE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ASPIRING%20BLOCKCHAIN%20DEVELOPER&descAlignY=60&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:8B0000,100:FF3131&height=190&section=header&text=HIMANSHU%20KAMBLE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ASPIRING%20BLOCKCHAIN%20DEVELOPER&descAlignY=60&descSize=17"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=00D68F&center=true&vCenter=true&width=700&lines=Building+the+Decentralized+Future;Learning+Solidity+%26+Ethereum;Exploring+Smart+Contract+Security;Turning+Ideas+into+Smart+Contracts" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=FF3131&center=true&vCenter=true&width=700&lines=Building+the+Decentralized+Future;Learning+Solidity+%26+Ethereum;Exploring+Smart+Contract+Security;Turning+Ideas+into+Smart+Contracts" />
 
 <br/>
 
 <a href="https://github.com/hkamble11">
-<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00D68F"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=FF3131"/>
 </a>
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D68F"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF3131"/>
 </a>
 
 </div>
@@ -68,20 +68,17 @@ I'm an aspiring Blockchain Developer interested in building practical decentrali
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hkamble11&show_icons=true&theme=transparent&hide_border=true&title_color=00D68F&icon_color=00D68F&text_color=C9D1D9&bg_color=0D1117"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hkamble11&show_icons=true&theme=transparent&hide_border=true&title_color=FF3131&icon_color=FF3131&text_color=C9D1D9&bg_color=0D1117"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hkamble11&layout=compact&theme=transparent&hide_border=true&title_color=00D68F&text_color=C9D1D9&bg_color=0D1117"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hkamble11&layout=compact&theme=transparent&hide_border=true&title_color=FF3131&text_color=C9D1D9&bg_color=0D1117"/>
 
 <br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=hkamble11&theme=transparent&hide_border=true&ring=00D68F&fire=00D68F&currStreakLabel=00D68F&sideLabels=C9D1D9&dates=888888&background=0D1117"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=hkamble11&theme=transparent&hide_border=true&ring=FF3131&fire=FF3131&currStreakLabel=FF3131&sideLabels=C9D1D9&dates=888888&background=0D1117"/>
 
 </div>
 
 ---
-
-
-
 
 ## ◈ CONTRIBUTION ACTIVITY
 
@@ -91,7 +88,7 @@ I'm an aspiring Blockchain Developer interested in building practical decentrali
 
 </div>
 
-
+---
 
 <div align="center">
 
@@ -99,6 +96,6 @@ I'm an aspiring Blockchain Developer interested in building practical decentrali
 
 *Exploring the possibilities of decentralized technology.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D68F,50:003B2B,100:050505&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3131,50:8B0000,100:050505&height=100&section=footer"/>
 
 </div>
