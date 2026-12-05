@@ -83,9 +83,10 @@ I'm an aspiring Blockchain Developer interested in building practical decentrali
 
 ## ◈ CONTRIBUTION ACTIVITY
 
+
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00D68F/hkamble11" alt="GitHub Contribution Calendar" width="95%"/>
+<img src="https://ghchart.rshah.org/00D68F/hkamble11" alt="GitHub Contributions" width="95%"/>
 
 </div>
 
