@@ -81,14 +81,15 @@ I'm an aspiring Blockchain Developer interested in building practical decentrali
 ---
 
 
-## ◈ CONTRIBUTION ACTIVITY
 
+## ◈ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00D68F/hkamble11" alt="GitHub Contributions" width="95%"/>
+[![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=hkamble11&bg_color=0d1117&color=00d68f&line=00d68f&point=ffffff&area=true&hide_border=true)](https://github.com/hkamble11)
 
 </div>
+
 
 
 <div align="center">
