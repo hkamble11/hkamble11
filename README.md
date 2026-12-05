@@ -36,30 +36,38 @@
 - 🌐 Blockchain in the Web3 World
 
 ---
-<!-- CAPTURE STACK -->
-<h2 align="center">CAPTURE STACK</h2>
+
+<!-- ================= CAPTURE STACK ================= -->
 
 <div align="center">
-  <!-- Your four skill badges here -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&repeat=true&width=500&height=55&lines=CAPTURE+STACK" alt="Capture Stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SOLIDITY-000000?style=flat&labelColor=000000&color=000000" />
+<img src="https://img.shields.io/badge/HARDHAT-000000?style=flat&labelColor=000000&color=000000" />
+<img src="https://img.shields.io/badge/SMART%20CONTRACT-000000?style=flat&labelColor=000000&color=000000" />
+<img src="https://img.shields.io/badge/REMIX%20IDE-000000?style=flat&labelColor=000000&color=000000" />
+
 </div>
 
-<!-- RED TEXT ANIMATION -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=FF0000&center=true&vCenter=true&width=600&lines=BUILD+%E2%80%A2+DEPLOY+%E2%80%A2+EVOLVE;CODE+THE+FUTURE;BLOCKCHAIN+IS+THE+WAY" />
-</div>
+<br/>
+<hr/>
 
-<!-- TECHNOLOGY STACK -->
+<!-- ================= TECHNOLOGY STACK ================= -->
+
 <h2 align="center">TECHNOLOGY STACK</h2>
-
-<!-- Your existing technology badges here -->
-
-## 🛠️ TECHNOLOGY STACK
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=solidity,java,python,html,css,js,react,nodejs,mongodb,git,github,docker&theme=dark" />
 
 </div>
+
+<br/>
+<hr/>
+
 
 ---
 
