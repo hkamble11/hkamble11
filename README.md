@@ -33,10 +33,24 @@
 
 ### Blockchain & Web3
 
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black"/>
-<img src="https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=ethereum&logoColor=white"/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=2500&pause=800&color=00FF99&center=true&vCenter=true&width=650&lines=BLOCKCHAIN+%26+WEB3;SMART+CONTRACT+DEVELOPMENT;BUILDING+ON+ETHEREUM;DECENTRALIZED+FUTURE" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=solidity,ethereum&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SOLIDITY-00FF99?style=for-the-badge&logo=solidity&logoColor=black"/>
+<img src="https://img.shields.io/badge/ETHEREUM-0D1117?style=for-the-badge&logo=ethereum&logoColor=00FF99"/>
+<img src="https://img.shields.io/badge/HARDHAT-0D1117?style=for-the-badge&logo=hardhat&logoColor=yellow"/>
+<img src="https://img.shields.io/badge/REMIX-000000?style=for-the-badge&logo=ethereum&logoColor=white"/>
+
+</div>
+
 
 ### Programming & Development
 
